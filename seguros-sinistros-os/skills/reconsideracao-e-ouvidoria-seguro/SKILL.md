@@ -1,6 +1,6 @@
 ---
 name: reconsideracao-e-ouvidoria-seguro
-description: "Minuta o pedido de reconsideração da recusa e o pedido dos documentos da regulação, controla a suspensão única da prescrição, e descreve canais administrativos (ouvidoria, Consumidor.gov.br, meios alternativos) apenas no limite do que o corpus capturou."
+description: "Minuta o pedido de reconsideração da recusa e o pedido dos documentos da regulação, controla a suspensão da prescrição pelo pedido de reconsideração (uma única vez, além das causas do Código Civil), e descreve canais administrativos (ouvidoria, Consumidor.gov.br, meios alternativos) apenas no limite do que o corpus capturou."
 ---
 
 # Reconsideração, documentos da regulação e canais administrativos
@@ -21,7 +21,7 @@ Recusa (data de ciência, meio), cronologia, matriz de `analise-recusa-sinistro`
 
 Conteúdo: identificação do sinistro; fundamentos da recusa e resposta ponto a ponto (da matriz); documentos novos; pedido de entrega dos documentos da regulação que fundamentaram a recusa e do relatório comum (arts. 82–83 — `context/lei-15040-2024.md:484-488`); pedido de decisão final fundamentada; reserva de direitos.
 
-**Prescrição (sob a hipótese da Lei 15.040):** a prescrição da pretensão de indenização ou capital será suspensa uma única vez, quando a seguradora receber pedido de reconsideração da recusa de pagamento, e a suspensão cessa quando o interessado for comunicado pela seguradora de sua decisão final (art. 127 e § ún. — `context/lei-15040-2024.md:738-740`). Consequências práticas:
+**Prescrição (sob a hipótese da Lei 15.040):** além das causas previstas no Código Civil, a prescrição da pretensão de indenização ou capital será suspensa uma única vez, quando a seguradora receber pedido de reconsideração da recusa de pagamento, e a suspensão cessa no dia em que o interessado for comunicado pela seguradora de sua decisão final (art. 127 e § ún. — `context/lei-15040-2024.md:738-740`). Consequências práticas:
 
 - só **um** pedido suspende; reconsiderações seguintes não;
 - o marco é o **recebimento** pela seguradora: guardar comprovante de entrega (sem ele, `PENDENTE DE PROVA`);

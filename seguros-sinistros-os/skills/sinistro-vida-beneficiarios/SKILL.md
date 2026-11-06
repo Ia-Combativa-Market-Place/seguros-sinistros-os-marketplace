@@ -17,7 +17,7 @@ description: "Sinistro de seguro de vida e integridade física para beneficiári
 
 Não é inventário nem partilha: disputa entre herdeiros sobre o capital vai ao plugin de Família Extrajudicial.
 
-**Localizadores:** C05 `context/jurisprudencia-verificada.md:53`; C06 `context/jurisprudencia-verificada.md:63`; C09 `context/jurisprudencia-verificada.md:93`.
+**Localizadores:** C05 `context/jurisprudencia-verificada.md:53`; C06 `:63`; C09 `:93`.
 
 ## 1. Entrada
 
@@ -38,7 +38,7 @@ Apólice/certificado individual ou coletivo, proposta e questionário de saúde,
 | Impenhorabilidade | capitais por morte ou perda da integridade são impenhoráveis e não sub-rogam | `context/lei-15040-2024.md:702`; Res. 439 art. 19 (`context/cnsp-439-2022.md:234-236`) |
 | Agravamento | em vida/integridade, só diferença de prêmio | `context/lei-15040-2024.md:130` |
 | Defesas posteriores ao sinistro | não oponíveis quando o risco é vida/integridade | `context/lei-15040-2024.md:448` |
-| Coletivo | alteração prejudicial exige anuência de 3/4 do grupo; resolução por inadimplemento só 90 dias após notificação ao estipulante | `context/lei-15040-2024.md:704-706`, `context/lei-15040-2024.md:156` |
+| Coletivo | alteração prejudicial exige anuência de 3/4 do grupo; resolução por inadimplemento só 90 dias após notificação ao estipulante | `context/lei-15040-2024.md:704-706`, `:156` |
 | Título executivo | contratos de seguro sobre a vida; CPC art. 784 VI (morte) | `context/lei-15040-2024.md:758-760`; `context/cpc-2015.md:736` |
 | Aviso | beneficiário tem os deveres do art. 66, no que couber; vedada cláusula de prazo máximo para comunicar (Res. 439 art. 20) | `context/lei-15040-2024.md:410`; `context/cnsp-439-2022.md:237-238` |
 | Prazos | art. 86 (cobertura) e art. 87 (pagamento; **suspensão única** em vida e integridade física — § 4º) | `context/lei-15040-2024.md:494`, `:508`, `:516` |
@@ -58,7 +58,7 @@ Súmulas (texto capturado, 🟡 de atualidade — compilação de 05/12/2025, an
 
 ## 4. Prescrição
 
-Lei 15.040: beneficiário — 3 anos da ciência do fato gerador (art. 126 III — `context/lei-15040-2024.md:736`); segurado (ex.: invalidez) — 1 ano da ciência da recusa (art. 126 II — `:734`); suspensão única na reconsideração (art. 127 — `:738-740`). Regime anterior: Súm. 101 (segurado em grupo — `context/stj-sumulas-ramos.md:105-106`), Súm. 278 (invalidez — `:438-441`), JT 98 t. 7 (beneficiário). Na análise temporal pedida, sem regime e evento ⇒ `BLOQUEADO` (T7, L1). Classificar segurada principal × terceiro, sem escolher ou contar prazo, não aciona essa trava.
+Lei 15.040: beneficiário — 3 anos da ciência do fato gerador (art. 126 III — `context/lei-15040-2024.md:736`); segurado (ex.: invalidez) — 1 ano da ciência da recusa (art. 126 II — `:734`); além das causas do CC, suspensão uma única vez pelo pedido de reconsideração, até a comunicação da decisão final (art. 127 — `:738-740`). Regime anterior: Súm. 101 (segurado em grupo — `context/stj-sumulas-ramos.md:105-106`), Súm. 278 (invalidez — `:438-441`), JT 98 t. 7 (beneficiário). Na análise temporal pedida, sem regime e evento ⇒ `BLOQUEADO` (T7, L1). Classificar segurada principal × terceiro, sem escolher ou contar prazo, não aciona essa trava.
 
 ## 5. Saída e controles
 

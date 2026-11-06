@@ -42,7 +42,7 @@ Dossiê completo, cronologia, matriz de recusa, mapa de cobertura, matriz tempor
 |---|---|---|
 | Segurado: indenização, capital, reserva | 1 ano contado da ciência da recepção da recusa expressa e motivada (art. 126 II — `context/lei-15040-2024.md:734`) | CC 206 § 1º II, hoje revogado (redação tachada `context/cc-2002-original.md:128`); JT 230 t. 1: termo inicial na ciência da recusa (`context/stj-jurisprudencia-em-teses.md:920-922`); Súm. 101, 229, 278 (`context/stj-sumulas-ramos.md:105-106`, `:229-232`, `:438-441`) — 🟡 |
 | Beneficiário ou terceiro prejudicado | 3 anos contados da ciência do respectivo fato gerador (art. 126 III — `context/lei-15040-2024.md:736`) | JT 98 t. 7: 10 anos para o terceiro beneficiário, CC 205 (`context/stj-jurisprudencia-em-teses.md:597-599`) — 🟡 |
-| Suspensão | uma única vez pelo pedido de reconsideração, até a comunicação da decisão final (art. 127 — `context/lei-15040-2024.md:738-740`) | Súm. 229 — 🟡 |
+| Suspensão | além das causas do Código Civil, uma única vez pelo pedido de reconsideração, até a comunicação da decisão final (art. 127 — `context/lei-15040-2024.md:738-740`) | Súm. 229 — 🟡 |
 
 Calcular as datas de cada coluna a partir dos documentos (ciência da recusa, fato gerador, reconsideração recebida, decisão final). **Não afirmar** qual coluna rege nem que súmula ou tese continua valendo (L1, L6). Sem regime e evento ⇒ `BLOQUEADO`.
 

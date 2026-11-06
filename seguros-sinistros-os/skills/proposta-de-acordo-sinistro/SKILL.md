@@ -38,7 +38,7 @@ Para cada fundamento controvertido, de `analise-recusa-sinistro`: argumento do c
 - **Responsabilidade civil:** a seguradora pode transacionar com o prejudicado sem que isso reconheça a responsabilidade do segurado (art. 106 — `context/lei-15040-2024.md:612`).
 - **Quitação:** delimitar o objeto (sinistro, cobertura, verbas); evitar quitação geral de outras coberturas ou sinistros; prever prazo e forma de pagamento e o efeito do atraso; nenhuma renúncia a direito não discutido.
 - **Meios alternativos/arbitragem:** só com instrumento assinado pelas partes, no Brasil e sob direito brasileiro (art. 129 — `context/lei-15040-2024.md:748`); regras do repositório de decisões ainda em consulta pública (L7).
-- Prescrição: a negociação **não** suspende prazo por si; a suspensão prevista é a do pedido de reconsideração (art. 127 — `context/lei-15040-2024.md:738-740`), uma única vez, sob a lei nova (T7). Alertar se o prazo condicional estiver próximo.
+- Prescrição: a negociação **não** suspende prazo por si; sob a lei nova (T7), além das causas do Código Civil, a prescrição se suspende uma única vez com o pedido de reconsideração da recusa, até a comunicação da decisão final (art. 127 — `context/lei-15040-2024.md:738-740`). Alertar se o prazo condicional estiver próximo.
 
 ## 5. Saída e controles
 
