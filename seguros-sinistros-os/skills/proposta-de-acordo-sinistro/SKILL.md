@@ -45,3 +45,27 @@ Para cada fundamento controvertido, de `analise-recusa-sinistro`: argumento do c
 Quadro de números + cenários + minuta de proposta/contraproposta e de termo de acordo (para revisão) + riscos.  Estado: `MINUTA PARA REVISÃO HUMANA`, `PENDENTE DE PROVA`, `PENDENTE DE FONTE` ou `BLOQUEADO` (por impedimento material do caso).
 
 **Poderes do advogado:** apenas alerta curto de que conferir os poderes na procuração é do advogado; não suspender redação, não exigir instrumento nem converter esta conferência em estado impeditivo. Preparar a proposta com os parâmetros informados, marcando campos de preenchimento sem inventar autorização ou ato praticado.
+
+## Calculo
+
+Script: `calc_seguros_valores.py` (versão 0.1.1), conta `acordo`: quadro de números da proposta (seção 2). Gravar o JSON com os campos abaixo (cada valor como texto, com o documento no campo de fonte) em `calc-entrada.json` na pasta privada do caso, pela ferramenta Write, e rodar um comando só: `python3 <script> --entrada <pasta-privada>/calc-entrada.json`, sem `cd`, `;`, `&&`, pipe ou JSON na linha de comando. O Bash serve só para o script; a revisão final e o template se leem pela ferramenta Read. Na entrega, não citar caminho do arquivo de entrada nem da pasta: dizer só que a conta foi conferida pelo script, com a versão. Achar o script, nesta ordem: (1) `<pasta-base>/../../scripts/calc_seguros_valores.py`, a partir da pasta base desta skill; (2) `find "$HOME" -name calc_seguros_valores.py -path '*/scripts/*'` e, vazio, o mesmo em `/`; havendo mais de um, usar o que responde `"versao": "0.1.1"` a `--versao`; (3) sem Python ou sem arquivo, conta aberta. Exit 0: usar o resultado com a memória e a contraprova; 2: pedir ao advogado o dado em forma inequívoca, sem normalizar; 3: entregar a `formula_aberta` com `[VERIFICAR]` e o motivo. O script não decide estado, quitação nem regime.
+
+```flags
+--entrada   arquivo   opcional   JSON; sem ele, entrada padrao
+--versao   flag   opcional   imprime a versao
+```
+```campos
+# script: calc_seguros_valores.py conta=acordo
+conta   enum   obrigatoria   conciliacao|acordo|salvamento
+contraproposta   valor   obrigatoria   valor da contraproposta
+oferta   valor   opcional   oferta da seguradora
+oferta_fonte   texto   opcional   documento e pagina
+reclamado   valor   opcional   valor reclamado
+reclamado_fonte   texto   opcional   documento e pagina
+faixa_minima   valor   opcional   piso autorizado pelo cliente
+faixa_maxima   valor   opcional   teto autorizado pelo cliente
+```
+
+## Conta aberta
+
+Sem script, fazer a conta à mão por `context/calculo-valores.md` §2 (fórmula com fonte, tabela de passos e caso resolvido) e escrever "conta não conferida por script". acima da oferta = contraproposta − oferta; abaixo do reclamado = reclamado − contraproposta; contraprova: oferta + (acima) + (abaixo) = reclamado; faixa: mínimo ≤ contraproposta ≤ máximo, sem levá-la à minuta.

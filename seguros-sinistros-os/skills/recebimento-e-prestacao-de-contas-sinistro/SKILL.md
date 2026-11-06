@@ -46,3 +46,33 @@ Se o pagamento ocorreu depois do prazo (hipótese dos arts. 86–87 ou da regra 
 ## 5. Saída e controles
 
 Quadro de conciliação + divergências + minuta de questionamento (se houver) + minuta de prestação de contas (se liberada).  Estado: `MINUTA PARA REVISÃO HUMANA`, `PENDENTE DE PROVA`, `PENDENTE DE FONTE` ou `BLOQUEADO`.
+
+## Calculo
+
+Script: `calc_seguros_valores.py` (versão 0.1.1), conta `conciliacao`: conciliação do recebimento (seção 2) e conta da prestação de contas (seção 4). Gravar o JSON com os campos abaixo (cada valor como texto, com o documento no campo de fonte) em `calc-entrada.json` na pasta privada do caso, pela ferramenta Write, e rodar um comando só: `python3 <script> --entrada <pasta-privada>/calc-entrada.json`, sem `cd`, `;`, `&&`, pipe ou JSON na linha de comando. O Bash serve só para o script; a revisão final e o template se leem pela ferramenta Read. Na entrega, não citar caminho do arquivo de entrada nem da pasta: dizer só que a conta foi conferida pelo script, com a versão. Achar o script, nesta ordem: (1) `<pasta-base>/../../scripts/calc_seguros_valores.py`, a partir da pasta base desta skill; (2) `find "$HOME" -name calc_seguros_valores.py -path '*/scripts/*'` e, vazio, o mesmo em `/`; havendo mais de um, usar o que responde `"versao": "0.1.1"` a `--versao`; (3) sem Python ou sem arquivo, conta aberta. Exit 0: usar o resultado com a memória e a contraprova; 2: pedir ao advogado o dado em forma inequívoca, sem normalizar; 3: entregar a `formula_aberta` com `[VERIFICAR]` e o motivo. O script não decide estado, quitação nem regime.
+
+```flags
+--entrada   arquivo   opcional   JSON; sem ele, entrada padrao
+--versao   flag   opcional   imprime a versao
+```
+```campos
+# script: calc_seguros_valores.py conta=conciliacao
+conta   enum   obrigatoria   conciliacao|acordo|salvamento
+reconhecido   valor   obrigatoria   valor reconhecido pela seguradora
+reconhecido_fonte   texto   opcional   documento e pagina
+creditos   lista   condicional   sem creditos documentados o recebido fica nao documentado (exit 3)
+creditos[].valor   valor   obrigatoria   -
+creditos[].data   data   opcional   AAAA-MM-DD
+creditos[].fonte   texto   opcional   documento e pagina
+honorarios_percentual   percentual   condicional   sem ele honorarios e liquido saem em formula (exit 3)
+honorarios_base   enum   condicional   recebido|reconhecido
+honorarios_fonte   texto   opcional   contrato de honorarios e pagina
+despesas   lista   opcional   so despesas autorizadas e documentadas; ausente = nenhuma deduzida, com aviso
+despesas[].valor   valor   obrigatoria   -
+despesas[].descricao   texto   obrigatoria   -
+despesas[].fonte   texto   opcional   documento e pagina
+```
+
+## Conta aberta
+
+Sem script, fazer a conta à mão por `context/calculo-valores.md` §1 (fórmula com fonte, tabela de passos e caso resolvido) e escrever "conta não conferida por script". diferença = reconhecido − Σ créditos documentados; honorários = % contratual × base contratual; líquido aritmético = recebido − honorários − despesas autorizadas; contraprova: honorários + líquido + despesas = recebido. Crédito sem documento não vira R$ 0: recebido, diferença e líquido ficam em fórmula.

@@ -18,6 +18,7 @@ Transparência total sobre escopo, limites e responsabilidades. **Leia antes de 
 - Analisa a recusa em matriz **fundamento × prova × resposta**, com alternativas e riscos.
 - Prepara **briefing** de cobrança judicial, tutela de urgência e quesitos de perícia, para revisão do advogado.
 - Concilia **valor reconhecido × valor pago** e prepara a prestação de contas ao cliente.
+- Confere as **contas em reais** (conciliação, comparação do acordo e reembolso de salvamento) com um script determinístico, só Python padrão e sem rede, que devolve a memória de cálculo com a regra e a fonte de cada número; onde não há Python, entrega a conta aberta para você conferir à mão.
 
 ## ❌ O que o plugin NÃO faz
 

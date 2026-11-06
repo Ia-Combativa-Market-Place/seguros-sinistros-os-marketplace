@@ -61,3 +61,28 @@ Ramos de danos fora do recorte (rural, garantia, crédito, transporte de carga, 
 Quadro de regras aplicáveis + valores com origem + faltas + argumentos com tensões.  Estado: `MINUTA PARA REVISÃO HUMANA`, `PENDENTE DE PROVA`, `PENDENTE DE FONTE` ou `FORA DO RECORTE`.
 
 **Salvamento — hipótese da Lei 15.040:** art. 67 § 5º (`context/lei-15040-2024.md:424`): a seguradora suporta a totalidade das despesas das medidas que expressamente recomendar para o caso específico, ainda que excedam o limite pactuado. Pedir recomendação expressa e comprovantes; não cortar ao teto/20% essa hipótese. Preservar § 2º (prevenção ordinária/manutenção não é salvamento, `context/lei-15040-2024.md:418`) e § 3º (medidas notoriamente inadequadas, `context/lei-15040-2024.md:420`); não afirmar regime do caso.
+
+## Calculo
+
+Script: `calc_seguros_valores.py` (versão 0.1.1), conta `salvamento`: reembolso de despesas de contenção ou salvamento (art. 67), nas duas hipóteses de regime. Gravar o JSON com os campos abaixo (cada valor como texto, com o documento no campo de fonte) em `calc-entrada.json` na pasta privada do caso, pela ferramenta Write, e rodar um comando só: `python3 <script> --entrada <pasta-privada>/calc-entrada.json`, sem `cd`, `;`, `&&`, pipe ou JSON na linha de comando. O Bash serve só para o script; a revisão final e o template se leem pela ferramenta Read. Na entrega, não citar caminho do arquivo de entrada nem da pasta: dizer só que a conta foi conferida pelo script, com a versão. Achar o script, nesta ordem: (1) `<pasta-base>/../../scripts/calc_seguros_valores.py`, a partir da pasta base desta skill; (2) `find "$HOME" -name calc_seguros_valores.py -path '*/scripts/*'` e, vazio, o mesmo em `/`; havendo mais de um, usar o que responde `"versao": "0.1.1"` a `--versao`; (3) sem Python ou sem arquivo, conta aberta. Exit 0: usar o resultado com a memória e a contraprova; 2: pedir ao advogado o dado em forma inequívoca, sem normalizar; 3: entregar a `formula_aberta` com `[VERIFICAR]` e o motivo. O script não decide estado, quitação nem regime.
+
+```flags
+--entrada   arquivo   opcional   JSON; sem ele, entrada padrao
+--versao   flag   opcional   imprime a versao
+```
+```campos
+# script: calc_seguros_valores.py conta=salvamento
+conta   enum   obrigatoria   conciliacao|acordo|salvamento
+despesas_salvamento   lista   obrigatoria   ao menos 1 despesa
+despesas_salvamento[].valor   valor   obrigatoria   -
+despesas_salvamento[].recomendada_expressamente   bool   obrigatoria   true so com documento da seguradora
+despesas_salvamento[].excluida   enum   opcional   nao|prevencao_ordinaria|notoriamente_inadequada
+despesas_salvamento[].fonte   texto   opcional   documento e pagina
+limite_pactuado_status   enum   obrigatoria   pactuado|nao_pactuado|nao_informado
+limite_pactuado   valor   condicional   obrigatorio se limite_pactuado_status = pactuado
+limite_maximo_indenizacao   valor   condicional   obrigatorio se limite_pactuado_status = nao_pactuado
+```
+
+## Conta aberta
+
+Sem script, fazer a conta à mão por `context/calculo-valores.md` §3 (fórmula com fonte, tabela de passos e caso resolvido) e escrever "conta não conferida por script". Lei 15.040: recomendadas expressamente (totalidade, art. 67 § 5º) + mín(demais, limite pactuado ou 20% do limite máximo de indenização, § 4º); com recomendadas e demais juntas, mostrar as leituras A (recomendadas fora do limite) e B (dentro), sem escolher. Regime anterior: mín(todas, limite fixado no contrato) (CC 771 par. ún., revogado); sem limite pactuado, fórmula. Hipóteses diferentes ficam lado a lado.

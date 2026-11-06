@@ -39,3 +39,7 @@ Lacunas conhecidas (L1–L11) e tensões (T1–T7) são declaradas nas próprias
 
 - `jurisprudencia-verificada.md`: nove trechos literais C01–C09 com metadados e resultado delimitado; acesso em 25/10/2026. C07/C08 preservam as fronteiras rural e não securitária. Não se trata de cópia integral byte a byte.
 - `fontes-jurisprudencia.json`: manifesto dos brutos, hashes SHA-256, URLs e proveniência da validação 639deb0; os brutos não integram o Git.
+
+## Conta aberta — material do plugin (06/11/2026)
+
+- `calculo-valores.md`: conta aberta das três contas do script `scripts/calc_seguros_valores.py` (conciliação do recebimento, comparação do acordo e reembolso de salvamento do art. 67 nas duas hipóteses de regime), com a fonte de cada termo no próprio corpus e um caso fictício resolvido à mão por conta. Não é fonte normativa nem cópia de fonte oficial.
