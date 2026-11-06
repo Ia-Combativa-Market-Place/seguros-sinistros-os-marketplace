@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'seguros-sinistros-os carregado — conferir apólice, datas e corpus local; minutas sujeitas à revisão do advogado'",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

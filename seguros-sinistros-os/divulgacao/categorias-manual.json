@@ -1,0 +1,32 @@
+{
+  "C0 — Portas, triagem e revisão final (4)": [
+    "seguros-sinistros-install",
+    "seguros-sinistros-master",
+    "triagem-seguros-sinistros",
+    "revisao-final-seguros-sinistros"
+  ],
+  "C1 — Enquadramento (3)": [
+    "mapa-cobertura-apolice",
+    "regime-temporal-seguro",
+    "legitimidade-polos-e-fronteiras-seguro"
+  ],
+  "C2 — Aviso e instrução (3)": [
+    "aviso-de-sinistro",
+    "dossie-documental-sinistro",
+    "pedidos-complementares-regulacao"
+  ],
+  "C3 — Regulação e decisão (4)": [
+    "analise-recusa-sinistro",
+    "reconsideracao-e-ouvidoria-seguro",
+    "sinistro-patrimonial-automovel",
+    "sinistro-vida-beneficiarios"
+  ],
+  "C4 — Disputa (3)": [
+    "proposta-de-acordo-sinistro",
+    "briefing-cobranca-indenizacao-securitaria",
+    "tutela-e-pericia-securitaria"
+  ],
+  "C5 — Recebimento (1)": [
+    "recebimento-e-prestacao-de-contas-sinistro"
+  ]
+}

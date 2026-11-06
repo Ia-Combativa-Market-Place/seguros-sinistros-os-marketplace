@@ -1,0 +1,8 @@
+{
+  "name": "seguros-sinistros-os",
+  "version": "0.1.0",
+  "description": "Apoio ao advogado do segurado e do beneficiário no sinistro, da apólice ao recebimento, com cronologia única, fonte local e revisão humana.",
+  "author": {
+    "name": "Sbroggio Advocacia & IA Combativa"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "seguros-sinistros-os-marketplace",
+  "description": "Marketplace oficial do plugin Seguros e Sinistros OS. Apoio ao advogado do segurado e do beneficiário no sinistro, da apólice ao recebimento.",
+  "owner": {
+    "name": "Sbroggio Advocacia & IA Combativa"
+  },
+  "plugins": [
+    {
+      "name": "seguros-sinistros-os",
+      "source": "./seguros-sinistros-os",
+      "description": "Apoio ao advogado do segurado e do beneficiário no sinistro, da apólice ao recebimento, com cronologia única, fonte local e revisão humana.",
+      "author": {
+        "name": "Sbroggio Advocacia & IA Combativa"
+      },
+      "version": "0.1.0"
+    }
+  ]
+}
