@@ -8,7 +8,7 @@ Plugin para o **advogado do segurado ou do beneficiário** (pessoa física ou ju
 
 ## Instalação pelo marketplace
 
-No Claude Desktop (Cowork): Personalização → Plugins → Adicionar → Adicionar marketplace → Adicionar de um repositório → `https://github.com/sbroggioadv/seguros-sinistros-os-marketplace` → Sincronizar; depois confira `seguros-sinistros-os` e instale. No Claude Code: `/plugin install seguros-sinistros-os --marketplace sbroggioadv/seguros-sinistros-os-marketplace`. Não use endereço de checkout nem envio de arquivo.
+No Claude Desktop (Cowork): Personalização → Plugins → Adicionar → Adicionar marketplace → Adicionar de um repositório → `https://github.com/Ia-Combativa-Market-Place/seguros-sinistros-os-marketplace` → Sincronizar; depois confira `seguros-sinistros-os` e instale. No Claude Code: `/plugin install seguros-sinistros-os --marketplace Ia-Combativa-Market-Place/seguros-sinistros-os-marketplace`. Não use endereço de checkout nem envio de arquivo.
 
 Selecione uma pasta privada por cliente e sinistro e inicie `/seguros-sinistros-install`; depois, `/seguros-sinistros-master`. Se houver erro, registre a mensagem e peça suporte sem enviar documentos sigilosos. O pacote de manual e capa é material de apoio, não mecanismo de instalação.
 

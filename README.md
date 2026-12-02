@@ -6,8 +6,8 @@ Produto vendido sob licença de uso: o código está em repositório público pa
 
 ## Instalação
 
-- **Claude Desktop (Cowork):** Personalização → Plugins → Adicionar → Adicionar marketplace → Adicionar de um repositório → `https://github.com/sbroggioadv/seguros-sinistros-os-marketplace` → Sincronizar; depois instale **seguros-sinistros-os**.
-- **Claude Code:** `claude plugin marketplace add sbroggioadv/seguros-sinistros-os-marketplace` e `claude plugin install seguros-sinistros-os@seguros-sinistros-os-marketplace`.
+- **Claude Desktop (Cowork):** Personalização → Plugins → Adicionar → Adicionar marketplace → Adicionar de um repositório → `https://github.com/Ia-Combativa-Market-Place/seguros-sinistros-os-marketplace` → Sincronizar; depois instale **seguros-sinistros-os**.
+- **Claude Code:** `claude plugin marketplace add Ia-Combativa-Market-Place/seguros-sinistros-os-marketplace` e `claude plugin install seguros-sinistros-os@seguros-sinistros-os-marketplace`.
 
 Depois de instalar, rode `/seguros-sinistros-install` e conduza o caso por `/seguros-sinistros-master`. Toda entrega é minuta para revisão do advogado; o plugin não é parecer jurídico, não confirma cobertura nem pagamento e não substitui o advogado.
 
